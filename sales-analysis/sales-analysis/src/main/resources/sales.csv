@@ -1,0 +1,7 @@
+orderId,region,salesPerson,product,quantity,unitPrice,orderDate
+1001,North,Alex,Widget,10,19.99,2024-01-05
+1002,South,Jordan,Gadget,5,29.99,2024-01-06
+1003,North,Alex,Gizmo,3,49.99,2024-01-06
+1004,West,Sam,Widget,20,19.99,2024-01-07
+1005,East,Chris,Gadget,7,29.99,2024-01-07
+1006,East,Chris,Widget,4,19.99,2024-01-08
