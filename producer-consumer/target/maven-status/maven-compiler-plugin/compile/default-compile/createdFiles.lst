@@ -1,0 +1,6 @@
+com/example/producerconsumer/AnalysisUtils.class
+com/example/producerconsumer/ProducerConsumerPipeline.class
+com/example/producerconsumer/SharedBuffer.class
+com/example/producerconsumer/Producer.class
+com/example/producerconsumer/Consumer.class
+com/example/producerconsumer/ProducerConsumerApp.class
